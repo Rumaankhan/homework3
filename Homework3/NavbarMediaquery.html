@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        nav{
+            display: flex;
+            justify-content: center;
+            background-color: gray;
+            height: 50px;
+        }
+        nav a{
+            color: black;
+            padding: 20px 30px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        @media screen and (max-width: 500px) {
+            nav{
+                background-color: lightgray;
+                flex-direction: column;
+                height: 150px;
+                align-items: center;
+            }
+            nav a{
+                padding: 10px;
+            }
+        }
+        .box{
+            width: 200px;
+            height: 200px;
+            margin: 10px;
+        }
+         div{
+             display: flex;
+             justify-content: center;
+             padding: 30px;
+            }
+            @media screen and (max-width: 500px) {
+                div{
+                    flex-direction: column;
+                    align-items: center;
+                    padding: 10px;
+                }
+            }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="">Home</a>
+        <a href="">About</a>
+        <a href="">Contact</a>
+    </nav>
+    <div>
+    <div class="box"><img src="https://tse4.mm.bing.net/th/id/OIP.VdDc3iT3PCrJnnsiThNzGgHaF_?pid=Api&P=0&h=180" alt=""></div>
+    <div class="box"><img src="https://tse4.mm.bing.net/th/id/OIP.qeXkjS3N8ovfxk6vt0s99wHaFi?pid=Api&P=0&h=180" alt=""></div>
+    <div class="box"><img src="https://tse4.mm.bing.net/th/id/OIP.eAQ-Ya_vor8NNot556284AHaFj?pid=Api&P=0&h=180" alt=""></div>
+    </div>
+</body>
+</html>
